@@ -5,10 +5,10 @@ let num2 = Number(prompt("Enter second number :"));
 
 let sum = num1 + num2;
 let sub = num1 - num2;
-let percentage = (num1 / num2) *100
+// let percentage = (num1 / num2) *100
 
 alert(
     "Sum=" + sum + 
-    "\nSub = "+ sub +
-    "\npercentage = "+ percentage + "%"
+    "\nSub = "+ sub 
+    // "\npercentage = "+ percentage + "%"
     )
